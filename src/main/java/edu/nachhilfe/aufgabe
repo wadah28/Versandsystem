@@ -1,0 +1,63 @@
+Aufgabe: Versandsystem
+
+Ein Versandunternehmen verwaltet unterschiedliche Arten von Sendungen. Es gibt Briefe, normale Pakete und Expresspakete.
+
+Alle Sendungen besitzen eine Sendungsnummer und ein Gewicht. Diese Daten dürfen nicht direkt von außerhalb verändert werden.
+
+Da eine allgemeine Sendung keinen einheitlichen Preis besitzt, soll Sendung eine abstrakte Klasse sein. Jede konkrete Sendungsart muss selbst festlegen, wie ihr Versandpreis berechnet wird.
+
+Versandarten
+Brief
+
+Der Preis eines Briefes wird folgendermaßen berechnet:
+
+Grundpreis:                 1,10 €
+Preis pro Kilogramm:        0,80 €
+Einschreiben optional:      2,50 €
+Paket
+
+Der Preis eines Pakets wird folgendermaßen berechnet:
+
+Grundpreis:                 4,50 €
+Preis pro Kilogramm:        1,20 €
+
+Ein Paket besitzt zusätzlich einen Warenwert. Es kann versichert werden. Die Versicherung kostet 2 % des Warenwertes.
+
+Expresspaket
+
+Ein Expresspaket ist eine besondere Form eines Pakets.
+
+Der Preis wird folgendermaßen berechnet:
+
+Grundpreis:                 8,00 €
+Preis pro Kilogramm:        2,00 €
+
+Die Versicherung kostet bei einem Expresspaket 5 % des Warenwertes.
+
+Anforderungen
+
+Erstellen Sie folgende Typen:
+
+Sendung
+Brief
+Paket
+ExpressPaket
+Versicherbar
+VersandApp
+
+Dabei sollen folgende Konzepte verwendet werden:
+
+Sendung ist eine abstrakte Klasse.
+Brief und Paket erben von Sendung.
+ExpressPaket erbt von Paket.
+Paket implementiert das Interface Versicherbar.
+Alle Attribute sind durch Einkapselung geschützt.
+Unterschiedliche Sendungen werden in einer List<Sendung> gespeichert.
+Der statische Typ der Variablen soll Sendung sein.
+Die dynamischen Typen sollen Brief, Paket und ExpressPaket sein.
+Die richtige Preisberechnung soll durch dynamische Polymorphie aufgerufen werden.
+Es darf kein instanceof für die Preisberechnung verwendet werden.
+
+Alle Klassen liegen im Package:
+
+package nachhilfe.versand;
